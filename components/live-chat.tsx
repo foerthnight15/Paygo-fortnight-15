@@ -71,7 +71,7 @@ export function LiveChat({ onClose }: LiveChatProps) {
     // PAY ID related questions
     if (message.includes("pay id") || message.includes("payid")) {
       if (message.includes("cost") || message.includes("price") || message.includes("how much")) {
-        return "The PAY ID costs ₦7,250. You can purchase it from the Buy PAY ID option on your dashboard."
+        return "The PAY ID costs ₦10,200. You can purchase it from the Buy PAY ID option on your dashboard."
       }
       if (message.includes("what is") || message.includes("purpose")) {
         return "A PAY ID is a unique identifier that allows you to withdraw funds from your PayGo account and make transactions. It's a one-time purchase that unlocks all the features of the app."
