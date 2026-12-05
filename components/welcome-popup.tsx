@@ -71,7 +71,7 @@ export function WelcomePopup({ userName, onClose }: WelcomePopupProps) {
               </div>
               <h3 className="text-lg font-bold mb-2">Get Your PAY ID</h3>
               <p className="text-gray-600 mb-4">
-                To withdraw funds, you'll need to purchase a PAY ID for ₦7,250. This is a one-time purchase that unlocks
+                To withdraw funds, you'll need to purchase a PAY ID for ₦10,200. This is a one-time purchase that unlocks
                 all features of the app.
               </p>
             </div>
